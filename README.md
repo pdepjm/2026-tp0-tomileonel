@@ -15,5 +15,5 @@ leyendo: philosophy of money
 clima: frio
 siempre montania
 
-![foto](https://www.google.com/url?sa=t&source=web&rct=j&url=http%3A%2F%2Fwww.startcomm.es%2F15-claves-para-triunfar-con-tu-presentacion%2F&ved=0CBYQjRxqFwoTCPico4j-6JMDFQAAAAAdAAAAABAH&opi=89978449)
+![foto](https://www.startcomm.es/wp-content/uploads/2015/05/Freeimages_1428641_69358700_lr.jpg)
 
